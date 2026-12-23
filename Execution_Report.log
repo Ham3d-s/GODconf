@@ -1,45 +1,45 @@
 --- GODconf v1.0 Report ---
-Generated on: 2026-12-22T18:53:18.137352
+Generated on: 2026-12-23T05:08:08.415226
 ========================================
 
 **Overall Summary:**
   - Repositories Scanned: 5
-  - Total Files Analyzed: 2187
-  - Total Unique Links Found: 1932
+  - Total Files Analyzed: 2189
+  - Total Unique Links Found: 1927
   - Links per File Ratio: 0.88
   - AI Success Rate: 100.00%
-  - Total Execution Time: 38.28 seconds
+  - Total Execution Time: 36.59 seconds
 
 **Repository Breakdown:**
   - mahdibland/V2RayAggregator:
     - Status: Success
-    - Files Analyzed: 1666
-    - Links Found: 1661
-    - Scan Time: 9.18s
-    - AI Success: 44/44 (100.0%)
+    - Files Analyzed: 1665
+    - Links Found: 1659
+    - Scan Time: 10.29s
+    - AI Success: 43/43 (100.0%)
   - SoliSpirit/v2ray-configs:
     - Status: Success
-    - Files Analyzed: 125
-    - Links Found: 125
-    - Scan Time: 1.57s
-    - AI Success: 125/125 (100.0%)
+    - Files Analyzed: 124
+    - Links Found: 124
+    - Scan Time: 1.72s
+    - AI Success: 124/124 (100.0%)
   - itsyebekhe/PSG:
     - Status: Success
-    - Files Analyzed: 321
+    - Files Analyzed: 327
     - Links Found: 75
-    - Scan Time: 2.44s
-    - AI Success: 254/254 (100.0%)
+    - Scan Time: 2.62s
+    - AI Success: 257/257 (100.0%)
   - barry-far/V2ray-Config:
     - Status: Success
-    - Files Analyzed: 57
-    - Links Found: 57
-    - Scan Time: 0.90s
-    - AI Success: 52/52 (100.0%)
+    - Files Analyzed: 55
+    - Links Found: 55
+    - Scan Time: 1.82s
+    - AI Success: 50/50 (100.0%)
   - mahsanet/MahsaFreeConfig:
     - Status: Success
     - Files Analyzed: 18
     - Links Found: 14
-    - Scan Time: 0.76s
+    - Scan Time: 0.87s
     - AI Success: 18/18 (100.0%)
 
 ========================================
